@@ -5,18 +5,19 @@
 #                                                     +:+ +:+         +:+      #
 #    By: yuliano <yuliano@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
-#    Created: 2025/10/18 12:51:33 by yuliano           #+#    #+#              #
-#    Updated: 2025/10/19 00:47:22 by yuliano          ###   ########.fr        #
+#    Created: 2025/03/11 05:32:19 by yuliano           #+#    #+#              #
+#    Updated: 2025/10/25 20:14:00 by yuliano          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = exe
+NAME = cub3D
 OBJ_DIR = ./obj
 SRC_DIR = ./src
-CFLAGS = -Wall -Wextra -Werror -I./ -I./mlx
+CFLAGS = -I./ -I./mlx 
 LIBS = ./mlx/libmlx.a -lX11 -lXext -lm
 
-OBJS = $(OBJ_DIR)/frame.o
+OBJS = $(OBJ_DIR)/gpt_main.o
+       
 
 all: libs $(NAME)
 	
